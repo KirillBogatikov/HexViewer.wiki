@@ -26,4 +26,4 @@
 Приложение позволяет просматривать содержимое файла в виде последовательности байт, значения которых представлены в качестве беззнакового целого 8-битного числа в шестнадцатеричной системе счисления.  
 Также пользователь может просматривать строковое представление содержимого файла
 
-![Screenshot](https://github.com/KirillBogatikov/HexViewer/doc/screenshot.png)
+![Screenshot](https://github.com/KirillBogatikov/HexViewer/blob/master/doc/screenshot.png)
